@@ -13,9 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Finance Calculator",
-  description:
-    "Understand your current position, plan spending in different modes, and simulate income, debt payoff, and net worth projections.",
+  title: "Weekly Team Sync",
+  description: "A focused video meeting workspace.",
 };
 
 export default function RootLayout({

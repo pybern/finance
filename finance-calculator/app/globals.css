@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #09090b;
-  --foreground: #f4f4f5;
+  --background: #111111;
+  --foreground: #ffffff;
 }
 
 @theme inline {
@@ -16,6 +16,27 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), system-ui, sans-serif;
+  margin: 0;
+  overflow: hidden;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #2d8cff;
+  color: white;
+}
+
+* {
+  scrollbar-color: #555 transparent;
+  scrollbar-width: thin;
 }
 
 /* Hide number input spinners; the calculator uses plain typed values. */
