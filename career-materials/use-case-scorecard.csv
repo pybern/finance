@@ -1,0 +1,18 @@
+Domain,Use case,Target user,Customer/colleague value (1-5),Financial value (1-5),Feasibility/data readiness (1-5),Speed to evidence (1-5),Risk tractability (1-5),Reusability (1-5),Weighted score,Primary outcome,Guardrail,Human boundary,Starter recommendation
+Contact Centre,Agent knowledge assistant,Service agent,5,4,4,5,4,5,4.50,First-contact resolution,Unsupported-answer rate,Agent selects and communicates response,Quick win
+Contact Centre,Automated interaction summary and disposition,Service agent,4,5,5,5,4,5,4.60,After-call work,Material omission rate,Agent confirms record before submission,Quick win
+Contact Centre,Real-time next-best action,Service agent,4,4,3,3,3,4,3.55,Resolution and appropriate action,Conduct exception rate,Agent remains accountable for action,Strategic bet
+Contact Centre,Automated customer-service chatbot,Customer,4,4,3,3,2,4,3.40,Successfully resolved contacts,Repeat contact and complaints,Human escalation available,Strategic bet
+Contact Centre,Interaction QA and coaching,Quality lead and agent,4,4,4,4,3,4,3.85,Quality coverage and improvement,False-positive and employee fairness rate,Reviewer validates consequential findings,Quick win
+Wealth Management,RM research and meeting preparation,Relationship manager,5,4,4,4,4,5,4.35,Preparation time and client relevance,Citation and entitlement failures,RM validates before client use,Quick win
+Wealth Management,Meeting notes and CRM follow-through,Relationship manager,4,4,4,5,4,5,4.25,Administrative time and record completeness,Material omission rate,RM confirms record and actions,Quick win
+Wealth Management,Suitability-document completeness assistant,Relationship manager and supervisor,5,4,3,3,3,4,3.80,Rework and control quality,Missed mandatory requirement,Licensed human owns suitability decision,Strategic bet
+Wealth Management,Personalized investment recommendation,Relationship manager and client,5,5,2,2,1,4,3.40,Advice relevance and conversion,Unsuitable recommendation,Qualified adviser retains full accountability,Defer pending controls
+Insurance,Claims document intake and extraction,Claims handler,4,5,4,5,4,5,4.45,Claims cycle time and touch reduction,Extraction error rate,Handler validates material fields,Quick win
+Insurance,Claims triage assistant,Claims handler,4,4,3,4,3,4,3.70,Routing time and accuracy,Priority or vulnerability misclassification,Handler can override and adverse decisions remain human,Strategic bet
+Insurance,Underwriting case preparation,Underwriter,5,4,3,3,3,4,3.80,Underwriter capacity and evidence consistency,Missing or unsupported evidence,Underwriter makes and records decision,Strategic bet
+Insurance,Automated underwriting decision,Customer and underwriter,4,5,2,2,1,3,3.05,Straight-through processing,Unfair or unexplained adverse outcome,Human review for exceptions and adverse decisions,Defer pending controls
+Insurance,Adviser knowledge assistant,Insurance adviser,4,4,4,4,4,5,4.10,Response speed and consistency,Outdated or non-approved content,Adviser validates client communication,Quick win
+Cross-domain,Permission-aware knowledge and retrieval service,All colleagues,5,4,3,3,4,5,4.05,Reuse and delivery speed,Entitlement or stale-content incidents,Domain owner approves sources and usage,Foundation
+Cross-domain,Multilingual AI evaluation harness,Product and control teams,4,3,3,4,5,5,3.90,Release confidence and reuse,Undetected language disparity,Independent review for high-risk releases,Foundation
+Cross-domain,AI observability and audit service,Technology and control teams,4,4,3,3,5,5,3.95,Incident detection and control evidence,Monitoring blind spots,Named owner reviews alerts and incidents,Foundation
