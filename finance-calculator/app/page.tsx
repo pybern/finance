@@ -18,7 +18,14 @@ type IconName =
   | "share"
   | "sparkles";
 
-const participants = [
+type Participant = {
+  name: string;
+  initials: string;
+  color: string;
+  host?: boolean;
+};
+
+const participants: readonly Participant[] = [
   { name: "You", initials: "JD", color: "#526fd6", host: true },
   { name: "Sarah Chen", initials: "SC", color: "#5b8f7b" },
   { name: "Michael Torres", initials: "MT", color: "#a56871" },
